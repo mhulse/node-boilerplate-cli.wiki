@@ -19,3 +19,8 @@ $ npm link
 # When done, remove link:
 $ npm unlink
 ```
+
+### Links
+
+* [Building command line tools with Node.js](https://developer.atlassian.com/blog/2015/11/scripting-with-node/)
+* [Tim Pettersen / bitbucket-snippet](https://bitbucket.org/tpettersen/bitbucket-snippet)
