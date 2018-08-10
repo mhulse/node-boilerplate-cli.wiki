@@ -32,6 +32,14 @@ $ npm unlink
 1. Install (from GitHub) production CLI code using `npm i [USER]/[REPO] -g`
 1. Rinse. Wash. Repeat.
 
+## Install using ssh
+
+For users with access to this repo:
+
+```bash
+$ npm i git+ssh://git@github.com/mhulse/node-boilerplate-cli.git#master -g
+```
+
 ## Links
 
 * [Building command line tools with Node.js](https://developer.atlassian.com/blog/2015/11/scripting-with-node/)
