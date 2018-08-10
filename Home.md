@@ -29,7 +29,7 @@ $ npm unlink
 1. If packages are old, use `npm i <package-name>@latest`
 1. To test, run `npm link`
 1. When done testing, run `npm unlink`
-1. Install production CLI code using `npm i git+ssh://git@bitbucket.org/mhulse/<repo-name>.git#master -g`
+1. Install (from GitHub) production CLI code using `npm i [USER]/[REPO] -g`
 1. Rinse. Wash. Repeat.
 
 ## Links
